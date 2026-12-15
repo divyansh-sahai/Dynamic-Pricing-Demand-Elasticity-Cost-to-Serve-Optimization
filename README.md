@@ -28,18 +28,20 @@ Retailers must balance the trade-off between higher per-unit margin and lower sa
 
 ## 4. Project Structure
 
+```text
 Dynamic_Pricing_Demand_Elasticity_Cost_to_Serve_Optimization/
 ├── data/
-│ ├── raw/ # Original online_retail_II.xlsx (unmodified)
-│ └── processed/ # Cleaned dev/holdout data, weekly features, train/val/test
+│   ├── raw/                  # Original online_retail_II.xlsx (unmodified)
+│   └── processed/            # Cleaned dev/holdout data, weekly features, train/val/test
 ├── notebooks/
-│ └── main.ipynb # Complete end-to-end analysis and modelling notebook
+│   └── main.ipynb            # Complete end-to-end analysis and modelling notebook
 ├── src/
-│ └── step2_inspect.py # Initial raw-file inspection script
-├── outputs/ # Model comparison, elasticity, profitability, optimization, scenarios
-├── visualisations/ # Final charts (PNG)
-├── documentation/ # Data dictionary, methodology, assumptions
+│   └── step2_inspect.py      # Initial raw-file inspection script
+├── outputs/                  # Model comparison, elasticity, profitability, optimization, scenarios
+├── visualisations/           # Final charts (PNG)
+├── documentation/            # Data dictionary, methodology, assumptions
 └── README.md
+```
 
 ## 5. Methodology & Workflow
 
